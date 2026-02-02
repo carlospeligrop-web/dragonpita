@@ -1,0 +1,150 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+body{
+    background-color: #E14E01;      
+}
+header{
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+}
+header h1{
+    color: #807760;
+}
+header a{
+    text-decoration: none;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+nav a{
+    color: #554C32;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bolder;
+    padding-left: 5px;
+    padding-right: 5px;
+    transition: all 0.3s ease;
+}
+nav a:hover{
+    background-color: #554C32;
+    color:white;   
+    display: inline-block;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+@media (max-width: 680px) {
+    header{
+        flex-direction: column;
+    }
+    nav{
+        flex-direction: column;
+        margin-top: 15px;
+        align-items: center;
+    }
+
+}
+
+main h1{
+    text-align: center;
+    font-size: 40px;
+    padding-top: 20px;
+}
+
+.cabecera {
+    height: 200px;
+    width: 100%;
+    overflow: hidden;
+    padding-top: 15px;
+}
+
+.cabecera img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hya td{
+    padding-left: 80px;
+    padding-right: 80px;
+    vertical-align: top;
+}
+
+.tipospizza {
+    padding-left: 80px;
+    padding-right: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;              
+    
+}
+
+.tipospizza figure {
+    width: 200px;           
+    text-align: center;     
+}
+
+.tipospizza img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;      
+    border-radius: 8px;
+}
+
+.tipospizza figcaption {
+    margin-top: 8px;
+    font-size: 15px;
+    color: #555;
+}
+
+.hrcorta {
+    margin-left: 80px;
+    margin-right: 80px;
+    border-radius: 5px;
+}
+
+.bloque {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;  
+    gap: 300px;  
+               
+}
+
+.texto {
+    width: 300px;          
+}
+
+.imagen img{
+    width: 100%;          
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    ;
+}
+
+.imagen figcaption{
+    text-align: center;
+}
+
+.lista {
+
+    text-align: center;
+}
+.lista ol{
+    list-style: decimal;
+    list-style-position: inside;
+    padding-left: 0px;
+}
+
+
+
